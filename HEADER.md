@@ -110,8 +110,9 @@ not come from this transit gateway's id.
 
 ### Two accounts
 
-The account that owns the transit gateway shares it with AWS RAM. The other account attaches its VPC with
-`transit_gateway_id`, and gives the attachment's id back:
+The account that owns the transit gateway shares it with AWS RAM:
+[terraform-aws-ram-resource-share](https://github.com/libre-devops/terraform-aws-ram-resource-share). The other
+account attaches its VPC with `transit_gateway_id`, and gives the attachment's id back:
 
 1. In the other account, `vpc_attachments` with `transit_gateway_id`. The attachment is
    [pending acceptance](https://docs.aws.amazon.com/vpc/latest/tgw/tgw-vpc-attachments.html), and no
@@ -156,7 +157,8 @@ gateway, and a transit gateway takes 5,000.
 - `aws_ec2_transit_gateway_default_route_table_association` and
   `aws_ec2_transit_gateway_default_route_table_propagation`, which make a route table the default one.
 - Direct Connect gateway associations.
-- Sharing the transit gateway with other accounts (AWS RAM).
+- Sharing the transit gateway with other accounts:
+  [terraform-aws-ram-resource-share](https://github.com/libre-devops/terraform-aws-ram-resource-share).
 
 ## Azure equivalent
 
