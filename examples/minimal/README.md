@@ -46,7 +46,7 @@ data "aws_availability_zones" "available" {
 locals {
   region = lookup(var.regions, var.loc, "eu-west-2")
 
-  transit_gateway_name = "tgw-${var.short}-${var.loc}-${terraform.workspace}-001"
+  transit_gateway_name = "tgw-${var.short}-${var.loc}-${terraform.workspace}-min-001"
   vpc_name             = "vpc-${var.short}-${var.loc}-${terraform.workspace}-001"
 }
 
