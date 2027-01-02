@@ -33,6 +33,4 @@ Each VPC sends its traffic to the transit gateway with a route in its own privat
 `vpc_routes`: the hub for `workloads_cidr_block`, and a workload for everything outside its own range. A
 security group still has to let the traffic in.
 
-The plan warns that the VPCs have no flow logs, which test VPCs can do without.
-
 [![Terraform Registry](https://img.shields.io/badge/registry-libre--devops-7B42BC?logo=terraform&logoColor=white)](https://registry.terraform.io/namespaces/libre-devops)
